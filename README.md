@@ -2,18 +2,20 @@
 
 [DockGo](https://dockgo.cn/) 的 Homebrew tap（第三方 tap，非 Homebrew 官方仓库）。
 
-## 安装
-
-```bash
-brew tap soonxf/tap
-brew trust soonxf/tap        # Homebrew 7 起第三方 tap 需先信任
-brew install --cask dockgo
-```
-
-或者一行安装（首次会因未信任被拒绝，按提示执行上面的 `brew trust` 后重试）：
+## 安装（一行命令）
 
 ```bash
 brew install --cask soonxf/tap/dockgo
+```
+
+Homebrew 会自动 tap 本仓库并信任这个显式指定的 cask，无需手动 `brew trust`。
+
+等价的分步写法（想先信任整个 tap 时用）：
+
+```bash
+brew tap soonxf/tap
+brew trust soonxf/tap
+brew install --cask dockgo
 ```
 
 ## 升级
