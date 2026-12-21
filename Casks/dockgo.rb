@@ -9,7 +9,7 @@ cask "dockgo" do
 
   livecheck do
     url "https://dockgo.cn/"
-    regex(/releases\/DockGo-(\d+(?:\.\d+)+)\.dmg/i)
+    regex(%r{releases/DockGo-(\d+(?:\.\d+)+)\.dmg}i)
   end
 
   depends_on macos: :monterey
