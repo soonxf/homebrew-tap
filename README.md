@@ -2,13 +2,24 @@
 
 [DockGo](https://dockgo.cn/) 的 Homebrew tap（第三方 tap，非 Homebrew 官方仓库）。
 
-## 安装（一行命令）
+## 安装
+
+GitHub 源（一行命令）：
 
 ```bash
 brew install --cask soonxf/tap/dockgo
 ```
 
 Homebrew 会自动 tap 本仓库并信任这个显式指定的 cask，无需手动 `brew trust`。
+
+Gitee 镜像（GitHub 访问受限时）：
+
+```bash
+brew tap soonxf/tap https://gitee.com/SOONXFGetee/homebrew-tap.git
+brew install --cask soonxf/tap/dockgo
+```
+
+一行命令的自动 tap 只认 GitHub，镜像源必须先显式 tap；tap 时指定的地址会被记住，后续更新 / 升级同走该源。
 
 等价的分步写法（想先信任整个 tap 时用）：
 
