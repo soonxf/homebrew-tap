@@ -1,6 +1,6 @@
 cask "dockgo" do
   version "9.3.0"
-  sha256 "8452481db9fb81606db43a1ecfca5397689de6676cdc795296c9d645b53a478c"
+  sha256 "094ae0543c18f25f475a7f1f228e90ba42803c58282cc34e75e0a91735bba2ba"
 
   url "https://dockgo.cn/releases/DockGo-#{version}.dmg"
   name "DockGo"
